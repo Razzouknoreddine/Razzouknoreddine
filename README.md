@@ -18,6 +18,7 @@ I build actuarial and stochastic models in Python: from first principles, valida
 | [**bav-pension-valuation**](https://github.com/Razzouknoreddine/bav-pension-valuation) | Pension liability valuation with the entry age normal method (§ 6a EStG) and Projected Unit Credit (HGB / IFRS), using Destatis cohort life tables and Bundesbank discount rates; interest-rate sensitivity, duration and longevity risk |
 | [**mc-sde-finance**](https://github.com/Razzouknoreddine/mc-sde-finance) | Monte Carlo simulation of interest-rate and asset models (Vasicek, CIR, Heston, Merton) with Euler-Maruyama and Milstein schemes; Value-at-Risk, Expected Shortfall and Kupiec backtesting |
 | [pkv-beitragskalkulation](https://github.com/Razzouknoreddine/pkv-beitragskalkulation) | Premium calculation for German private health insurance (PKV) under the equivalence principle: net and gross premiums, ageing reserves and premium adjustments via the triggering factor (§ 155 VAG, KVAV); validated against DGVFM reference examples |
+| [pkv-aktuar-ki-agent](https://github.com/Razzouknoreddine/pkv-aktuar-ki-agent) | AI agent for PKV actuaries built with n8n and Gemini: answers premium and regulatory questions in chat and calls the live REST API of pkv-beitragskalkulation (deployed on Render) as tools for premiums, ageing reserves and premium adjustments (§ 155 VAG) |
 
 Every project is tested automatically with GitHub Actions and validated against analytical or published results.
 
